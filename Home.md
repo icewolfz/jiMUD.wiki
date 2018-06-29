@@ -1,4 +1,4 @@
-#jiMUD
+# jiMUD
 
 jiMUD is a desktop application based on [ShadowMUD's web client](www.shadowmud.com) in an attempt to offer a standalone version that can offer more features with out the worry of limited storage space and offer better performance and options with out being confined to the web browser.
 ## FAQ
