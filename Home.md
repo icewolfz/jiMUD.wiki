@@ -1,4 +1,5 @@
-# jiMUD
+#jiMUD
+
 jiMUD is a desktop application based on [ShadowMUD's web client](www.shadowmud.com) in an attempt to offer a standalone version that can offer more features with out the worry of limited storage space and offer better performance and options with out being confined to the web browser.
 ## FAQ
 
@@ -8,13 +9,17 @@ Basic questions answered about jiMUD
 
 ## Command line arguments
 
-- `-h, --help`                    Print console help
-- `-d, --debug`                   Enable dev tools for all windows
-- `-s=[file], --setting=[file]`   Override default setting file
-- `-mf=[file], --map=[file]`      Override default map file
-- `-c=[name], --character=[name]` Allows you to load/create a character from character database
-- `-pf=[list], --profiles[]`      Set which profiles will be enabled, if not found will default
-- `-v, --version`                 Print current version
+- `-h, --help`                                Print console help
+- `-d, --debug`                               Enable dev tools for all windows
+- `-s=[file], --settings=[file]`               Override default setting file
+- `-mf=[file], --map=[file]`                  Override default map file
+- `-c=[name], --character=[name]`             Allows you to load/create a character from character database
+- `-pf=[list], --profiles[]`                  Set which profiles will be enabled, if not found will default
+- `-v, --version`                             Print current version
+- `-e, --editor, -e=[file], --editor=[file]`  Open code editor
+- `-eo, --eo, -eo=[file], --eo=[file]`        Open only the code editor
+- `-no-pd, -no-portable-dir`                  When using portable exe use default local data directory
+- `-data-dir=[file]`                          Set a custom directory to store saved data
 
 ## References
 
@@ -28,6 +33,7 @@ Basic questions answered about jiMUD
 - [Assets](docs/assets.md)
 - [Mapper](docs/mapper.md)
 - [Immortal Tools](docs/immortal.md)
+- [Code editor](docs/codeeditor.md)
 
 ## Known Issues
 
@@ -42,6 +48,8 @@ Basic questions answered about jiMUD
   - Paste may lose some colors/background colors on pasted, this is a bug in TinyMCE editor
   - When apply styles to all text some styles may get stuck
   - Some styles will not flash when flashing is enabled depending on order of styles applied
-  - Reverse style has wierd results with heavy nesting of reverse tags and colors, suggest to just use normal background colors.
+  - Reverse style has weird results with heavy nesting of reverse tags and colors, suggest to just use normal background colors.
   - Correction from context menu may remove applied styles depending on if they are just that word
+- General slow performance, do not use --disable-gpu it can impact overall performance
 - [Mapper](docs/mapper.md#know-issues)
+- [Code editor](docs/codeeditor.md#know-issues)
